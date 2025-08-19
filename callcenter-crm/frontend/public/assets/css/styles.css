@@ -1,0 +1,24 @@
+:root{
+  --yale-blue:#134074;
+  --berkeley-blue:#13315c;
+  --oxford-blue:#0b2545;
+  --powder-blue:#8da9c4;
+  --mint-cream:#eef4ed;
+}
+body{background:var(--mint-cream);font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;}
+.navbar{background:var(--yale-blue);}
+.navbar .navbar-brand, .navbar .nav-link{color:#fff;}
+.card{border:0; box-shadow:0 6px 24px rgba(0,0,0,.08);}
+.btn-primary{background:var(--berkeley-blue);border-color:var(--berkeley-blue);}
+.btn-primary:hover{background:var(--oxford-blue);border-color:var(--oxford-blue);}
+.table thead{background:var(--powder-blue);}
+.badge-status{padding:.35rem .5rem;border-radius:.5rem;}
+.badge-open{background:#e6f4ff;color:#084298;border:1px solid #b6d9ff;}
+.badge-pending{background:#fff3cd;color:#664d03;border:1px solid #ffe69c;}
+.badge-resolved{background:#d1e7dd;color:#0f5132;border:1px solid #badbcc;}
+.badge-closed{background:#f8d7da;color:#842029;border:1px solid #f5c2c7;}
+.chat-box{height:420px;overflow:auto;background:#fff;border-radius:.5rem;padding:1rem;border:1px solid #eee;}
+.chat-msg{padding:.5rem .75rem;border-radius:.5rem;margin:.5rem 0;max-width:70%;}
+.chat-in{background:#f1f5f9;align-self:flex-start}
+.chat-out{background:#dbeafe;align-self:flex-end;margin-left:auto}
+.footer-fixed{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #eee;padding:.5rem 1rem;}
